@@ -10,10 +10,8 @@
 - [[Blogdown workflow]]
 - [[Contributor Workflow]]
   - [[Workflow Initialization]]
-  - [[Local Testing]]
 - [[Maintainer Workflow]]
   - [[Workflow Initialization]]
-  - [[Local Testing]]
 - [[Integrator Workflow]]
 - [[Publisher Workflow]]
 
