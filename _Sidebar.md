@@ -1,4 +1,4 @@
-[[[https://ansperformance.eu/images/ec-logo.png|alt="EUROCONTROL Logo"|height=210px|width=210px]]](http://www.eurocontrol.int)
+[[[https://ansperformance.eu/images/ec-logo.png|alt="EUROCONTROL Logo"|height=52px|width=52px]]](http://www.eurocontrol.int)
 
 ### Setup
 - [[Rationale]]
