@@ -1,0 +1,196 @@
+> [Wiki](Home) ▸ **Tools Installation and Setup**
+
+* [Prerequisites](#prerequisites)
+   - [Environment variables](#environment-variable)
+* [Pre-installed tools and Configuration](#pre-installed-tools-and-configuration)
+   - [Checks](#checks)
+* [ROracle](#roracle)
+* [Packages](#packages)
+   - [Useful packages](#useful-packages)
+   - [Other packages](#other-packages)
+   - [Installation from source](#installation-from-source)
+* [Customization](#customization)
+* [NEST](#nest)
+
+
+## Prerequisites
+
+### Environment Variables
+
+Find the panel where to [edit the environment variable](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup#findeditenv)
+Set or append to them as follows:
+
+* Set `HOME` to `C:\Users\<user id>`. Of course substitute `<user id>` with you PC account id (**without** the Domain [i.e. `SKY`])
+* Set `http_proxy` and `https_proxy` (**Note**: `http://`) to
+   
+   ```txt
+     http://<user id>:<password>@pac.eurocontrol.int:9512
+   ```
+   Of course substitute `<user id>` with you PC account id (**without** the Domain [i.e. `SKY`]), and `<password>` with you PC login password
+* Set `OSDRIVE` to `C:`
+* Set `R_VERSION` to the version of R installed by IT, i.e. `R-3.5.1` (and change it whenever we will ask for an upgrade)
+* Set `R_LIBS_USER` to
+   - `%HOME%\Documents\R\win-library\3.5`  (eventually create the relevant folders)
+   - `C:\Program Files\R\%R_VERSION%\library`
+* Append to `Path` (create it if it does not exist)
+   - the result of `shortPathName("C:/Program Files/Rtools/bin")` with one single `\`, i.e. `C:\PROGRA~1\Rtools\bin\`
+   - `%OCI_LIB64%`
+   - the result of `shortPathName("C:/Program Files/Rtools/mingw_64/bin")` with one single `\`, i.e.  `C:\PROGRA~1\Rtools\mingw_64\bin`
+* Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
+* Set `BINPREF` to `C:/PROGRA~1/Rtools/mingw_$(WIN)/bin/`
+
+
+## Pre-installed tools and Configuration ##
+
+IT Help Desk should have already pushed the following tools on your machine:
+
+* [git](https://gitforwindows.org/)
+  If `Startup` --> `All Programs` --> `Git` --> `Git Bash` triggers a new window that closes immediately, then
+  - pin it to Startup
+  - Right-click / Properties the pinned `Git Bash` and change `Target:` from
+    
+    > "C:\Program Files\Git\git-bash.exe" --cd-to-home
+    
+    to 
+    
+    > "C:\Program Files\Git\bin\bash.exe" --cd-to-home --login -i
+* [R](https://www.r-project.org/) and [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
+* [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html)
+
+Also you should have the right AppBlocker configuration, i.e. no issues when running R packages installed on `%HOME%\Documents\R\win-library\3.5`. See tests from [Useful Packages](#useful-packages).
+
+### Checks
+
+* make sure Rtools is installed and can be found by R/RStudio, execute in the R (eventually installe `pkgbuild`):
+
+```
+> install.packages("pkgbuild")
+> pkgbuild::find_rtools(debug =TRUE)
+Scanning R CMD config CC...
+cc_path: C:/PROGRA~1/Rtools/mingw_64/bin/gcc 
+install_path: C:/PROGRA~1/Rtools 
+VERSION.txt
+Rtools version 3.5.0.4 
+Found compatible gcc from R CMD config CC
+[1] TRUE
+```
+
+## ROracle
+In order to be able to access our Oracle databases from R, you need to install the `ROracle` package.
+It needs source code compilation, and here are the steps to install it:
+
+* ROracle
+  * see BINPREF above.
+  * From within RStudio
+    * Check whether you development environment is ok:
+      ```shell
+      > system('g++ -v')
+      Using built-in specs.
+      COLLECT_GCC=C:\PROGRA~1\Rtools\mingw_64\bin\G__~1.EXE
+      COLLECT_LTO_WRAPPER=C:/PROGRA~1/Rtools/mingw_64/bin/../libexec/gcc/x86_64-w64-mingw32/4.9.3/lto-wrapper.exe
+      Target: x86_64-w64-mingw32
+      Configured with: ../../../src/gcc-4.9.3/configure --host=x86_64-w64-mingw32 --build=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=/mingw64 --with-sysroot=/home/Jeroen/mingw-gcc-4.9.3/x86_64-493-posix-seh-rt_v3-s/mingw64 --with-gxx-include-dir=/mingw64/x86_64-w64-mingw32/include/c++ --enable-static --disable-shared --disable-multilib --enable-languages=c,c++,fortran,lto --enable-libstdcxx-time=yes --enable-threads=posix --enable-libgomp --enable-libatomic --enable-lto --enable-graphite --enable-checking=release --enable-fully-dynamic-string --enable-version-specific-runtime-libs --disable-isl-version-check --disable-cloog-version-check --disable-libstdcxx-pch --disable-libstdcxx-debug --enable-bootstrap --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-gnu-as --with-gnu-ld --with-arch=nocona --with-tune=core2 --with-libiconv --with-system-zlib --with-gmp=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --with-mpfr=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --with-mpc=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --with-isl=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --with-cloog=/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static --enable-cloog-backend=isl --with-pkgversion='x86_64-posix-seh, Built by MinGW-W64 project' --with-bugurl=http://sourceforge.net/projects/mingw-w64 CFLAGS='-O2 -pipe -I/home/Jeroen/mingw-gcc-4.9.3/x86_64-493-posix-seh-rt_v3-s/mingw64/opt/include -I/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-zlib-static/include -I/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static/include' CXXFLAGS='-O2 -pipe -I/home/Jeroen/mingw-gcc-4.9.3/x86_64-493-posix-seh-rt_v3-s/mingw64/opt/include -I/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-zlib-static/include -I/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static/include' CPPFLAGS= LDFLAGS='-pipe -L/home/Jeroen/mingw-gcc-4.9.3/x86_64-493-posix-seh-rt_v3-s/mingw64/opt/lib -L/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-zlib-static/lib -L/home/Jeroen/mingw-gcc-4.9.3/prerequisites/x86_64-w64-mingw32-static/lib '
+      Thread model: posix
+      gcc version 4.9.3 (x86_64-posix-seh, Built by MinGW-W64 project) 
+      ```
+
+      ```shell
+      > system('where make')
+      C:\Program Files\Rtools\bin\make.exe
+      ```
+
+    * Install the `devtools` package:
+
+      ```shell
+      > install.packages(c("devtools", "pkgbuild"))
+      > library(devtools)
+      > library(pkgbuild)
+      > find_rtools()
+      [1] TRUE
+      ```
+
+    * Install the `ROracle` package:
+
+      ```shell
+      > install.packages("ROracle")
+      ```
+      and test it:
+
+      ```shell
+      > library(ROracle)
+      > drv <- dbDriver("Oracle")
+      > con <- dbConnect(drv, "prutest", "youknowthepassword", dbname="porape5")
+      > rs <- dbSendQuery(con, "select sysdate from dual")
+      > fetch(rs)
+                    SYSDATE
+      1 2016-11-04 12:58:25
+      ```
+
+      and disconnect at the end:
+
+      ```shell
+      > dbDisconnect(con)
+      ```
+
+## Packages
+
+### Useful packages
+
+Install 
+* [`tinytex`](https://yihui.name/tinytex/). In order to test it, create an RMarkdown document from one of the templates.
+   Compile and test different outputs, i.e. HTML and PDF.
+   - create a new `temp` folder in the R library (`C:\Users\<user id>\Documents\R\win-library\3.5\temp`)
+   - create a new environment variable `TMPDIR`, set to `C:\Users\<user id>\Documents\R\win-library\3.5\temp`
+   - set the correct temp folder in R
+     ```r
+     > configure.vars="TMPDIR=C:/Users/<user id>/Documents/R/win-library/3.5/temp"
+     ```
+   - install the package
+     ```r
+     > install.packages('tinytex')
+     ```
+   - install TeX and Co.
+     ```r
+     > tinytex::install_tinytex()
+     ```
+* `tidyverse`. Test it by running some of the code from the `dplyr` vignette.
+
+### Other packages
+If you develop an R package you need the following tools (to be checked with IT Service Desk):
+   * Ghostscript, qpdf and relevant ENV vars `R_GSCMD`, `R_QPDF`. See [this link](https://stat.ethz.ch/R-manual/R-devel/library/tools/html/compactPDF.html)
+
+### Installation from source
+
+When installing a package from source, it's possible that the installation fails when both 32 and 64-bit versions are intended to be installed. To overcome this, add `type = "source", INSTALL_opts = "--no-multiarch"` (e.g. `install.packages("stars", type = "source", INSTALL_opts = "--no-multiarch")`.
+
+## Customization
+
+Put the following in your `.Rprofile` (you can edit it via `usethis::edit_r_profile()`)
+```{r}
+.First <- function() {
+  options(
+    repos = c(CRAN = "https://cran.rstudio.com/"),
+    keep.source = TRUE,
+    keep.source.pkgs = TRUE,
+    browserNLdisabled = TRUE,
+    deparse.max.lines = 2,
+    devtools.install.args = "--no-multiarch",
+    # prompt
+    prompt = "> ",
+    # `continuee` prompt, a space is good for easy copy & paste
+    continue = " "
+    )
+}
+```
+
+You can also copy the files from the [`dotfiles`](https://github.com/euctrl-pru/dotfiles) repo in your HOME directory in order to customize your command line experience (they are just about few Unix aliases).
+
+
+## NEST
+
+NEST has to be installed manually using your DDR2 account.
+
+* Log in to DDR2 on https://ext.eurocontrol.int/ddr/
+* Click on "Tools Download"
+* Download the latest NEST version (e.g. Setup_NEST_1.6.0.exe)
+* The installation file should be approved by IT so no problems should occur.
