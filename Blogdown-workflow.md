@@ -16,6 +16,17 @@ The project is setup to have the generated HTML file put in `../pru-portal-gener
 
 # Setup / initialization
 
+## Hugo
+
+1. Download the [hugo version](https://github.com/gohugoio/hugo/releases) you want to use (see also `netlify.toml` to test and define the hugo version for the different [Deploy Contexts](https://www.netlify.com/blog/2016/08/30/introducing-deploy-contexts-in-netlify/))
+
+1. On MS Windows work laptop copy the `hugo.exe` in the `<home>/dev/`
+
+1. set the `blogdown.hugo.dir` option accordingly, see [Appendix D 1](https://bookdown.org/yihui/blogdown/more-global-options.html#) of the Blogdown book.
+
+
+## Local setup
+
 Clone the repo (AND submodules) to `pru-portal`
 
 ```shell
