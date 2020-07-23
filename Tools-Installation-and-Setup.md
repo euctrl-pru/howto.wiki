@@ -28,9 +28,9 @@ Set or append to them as follows:
    -  `https_proxy` (**Note**: `http://`) to `http://%USERNAME%:%HTTP_PROXY_PASSWORD%@pac.eurocontrol.int:9512`
 
 * Set `OSDRIVE` to `C:`
-* Set `R_VERSION` to the version of R installed by IT, i.e. `R-3.5.1` (and change it whenever we will ask for an upgrade)
+* Set `R_VERSION` to the major.minor version of R installed by IT, i.e. `R-3.6` if R version is `R-3.6.3` (and **change it whenever we will ask for an upgrade**)
 * Set `R_LIBS_USER` to
-   - `C:\Users\%USERNAME%\dev\R\win-library\3.5`  (eventually create the relevant folders)
+   - `C:\Users\%USERNAME%\dev\R\win-library\%R_VERSION%`  (eventually create the relevant folders)
    - `C:\Program Files\R\%R_VERSION%\library`
 
 The following is needed only if you are going to compile `ROracle`, otherwise ask Enrico for a pre-compiled zip.
