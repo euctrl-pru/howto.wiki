@@ -21,17 +21,19 @@ Find the panel where to [edit the environment variable](https://github.com/euctr
 Set or append to them as follows:
 
 * Set `HOME` to `C:\Users\<user id>`. Of course substitute `<user id>` with you PC account id (**without** the Domain [i.e. `SKY`])
-* Set `http_proxy` and `https_proxy` (**Note**: `http://`) to
-   
-   ```txt
-     http://<user id>:<password>@pac.eurocontrol.int:9512
-   ```
-   Of course substitute `<user id>` with you PC account id (**without** the Domain [i.e. `SKY`]), and `<password>` with you PC login password
+* Set your proxy password in environment variable `HTTP_PROXY_PASSWORD`
+* (Eventually create and) Set the following environment variables in order for R and unix tools to pick proxy settings up:
+
+   - `http_proxy` to `http://%USERNAME%:%HTTP_PROXY_PASSWORD%@pac.eurocontrol.int:9512`
+   -  `https_proxy` (**Note**: `http://`) to `http://%USERNAME%:%HTTP_PROXY_PASSWORD%@pac.eurocontrol.int:9512`
+
 * Set `OSDRIVE` to `C:`
 * Set `R_VERSION` to the version of R installed by IT, i.e. `R-3.5.1` (and change it whenever we will ask for an upgrade)
 * Set `R_LIBS_USER` to
-   - `%HOME%\Documents\R\win-library\3.5`  (eventually create the relevant folders)
+   - `C:\Users\%USERNAME%\dev\R\win-library\3.5`  (eventually create the relevant folders)
    - `C:\Program Files\R\%R_VERSION%\library`
+
+The following is needed only if you are going to compile `ROracle`, otherwise ask Enrico for a pre-compiled zip.
 * Append to `Path` (create it if it does not exist)
    - the result of `shortPathName("C:/Program Files/Rtools/bin")` with one single `\`, i.e. `C:\PROGRA~1\Rtools\bin\`
    - `%OCI_LIB64%`
@@ -55,9 +57,11 @@ IT Help Desk should have already pushed the following tools on your machine:
     
     > "C:\Program Files\Git\bin\bash.exe" --cd-to-home --login -i
 * [R](https://www.r-project.org/) and [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
+
+(Only needed for compiling `ROracle`)
 * [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html)
 
-Also you should have the right AppBlocker configuration, i.e. no issues when running R packages installed on `%HOME%\Documents\R\win-library\3.5`. See tests from [Useful Packages](#useful-packages).
+Also you should have the right AppBlocker configuration, i.e. no issues when running R packages installed on `C\Users\%USERNAME%\dev\R\win-library\3.5`. See tests from [Useful Packages](#useful-packages).
 
 ### Checks
 
@@ -77,6 +81,7 @@ Found compatible gcc from R CMD config CC
 
 ## ROracle
 In order to be able to access our Oracle databases from R, you need to install the `ROracle` package.
+Take a precopiled one from Enrico, otherwise follow on.
 It needs source code compilation, and here are the steps to install it:
 
 * ROracle
