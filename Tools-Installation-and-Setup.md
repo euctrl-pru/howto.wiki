@@ -30,7 +30,7 @@ Set or append to them as follows:
 * Set `OSDRIVE` to `C:`
 * Set `R_VERSION` to the major.minor version of R installed by IT, i.e. `R-3.6` if R version is `R-3.6.3` (and **change it whenever we will ask for an upgrade**)
 * Set `R_LIBS_USER` to
-   - `C:\Users\%USERNAME%\dev\R\win-library\%R_VERSION%`  (eventually create the relevant folders)
+   - `C:\Users\<user>\dev\R\win-library\R-4`  (eventually create the relevant folder: R-3 for R-3.x.y, R-4 for R-4.x.y)
    - `C:\Program Files\R\%R_VERSION%\library`
 
 The following is needed only if you are going to compile `ROracle`, otherwise ask Enrico for a pre-compiled zip.
