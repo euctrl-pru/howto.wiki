@@ -4,7 +4,6 @@
    - [Environment variables](#environment-variable)
 * [Pre-installed tools and Configuration](#pre-installed-tools-and-configuration)
    - [Checks](#checks)
-* [ROracle](#roracle)
 * [Packages](#packages)
    - [Useful packages](#useful-packages)
    - [Other packages](#other-packages)
