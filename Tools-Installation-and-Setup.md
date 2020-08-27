@@ -120,6 +120,13 @@ Install all of them via
 > install.packages("tidyverse")
 ```
 
+#### `renv`
+The [`renv`]() package 
+Let the cache location point to `C:\Users\<username>\dev\renv` via the environment variable `RENV_PATHS_ROOT`.
+
+Also if you are using `renv` in a project you need to host it in a folder under your `C:\users\<username>\dev`,
+for example `C:\users\<username>\dev\repos\my_project`.
+
 #### ROracle
 In order to be able to access our Oracle databases from R, you need to install the `ROracle` package.
 Take a precopiled one from Enrico, otherwise follow on.
