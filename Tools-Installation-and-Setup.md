@@ -140,24 +140,43 @@ It needs source code compilation, and here are the steps to install it:
 
 ### Useful packages
 
-Install 
-* [`tinytex`](https://yihui.name/tinytex/). In order to test it, create an RMarkdown document from one of the templates.
-   Compile and test different outputs, i.e. HTML and PDF.
-   - create a new `temp` folder in the R library (`C:\Users\<user id>\Documents\R\win-library\3.5\temp`)
-   - create a new environment variable `TMPDIR`, set to `C:\Users\<user id>\Documents\R\win-library\3.5\temp`
-   - set the correct temp folder in R
+#### The [`tinytex`](https://yihui.name/tinytex/) and TeX/LaTeX
+* Install the `tinytex` R package, from R/Rstudio console execute:
+   ```r
+   > install.packages("tinytex")
+   ```
+
+* Install the TeXLive as prebuilt by Yihui Xie (we cannot use `tinytex::install_tinytex()` because it will end up in `C:\Users\spi\AppData\Roaming` from which we do not have execution rights):
+   - download the [binary build zip file](https://yihui.org/tinytex/TinyTeX.zip)
+   - unzip it in your `dev` folder, i.e. `C:\Users\<username>\dev` and verify
      ```r
-     > configure.vars="TMPDIR=C:/Users/<user id>/Documents/R/win-library/3.5/temp"
+     > tinytex::tinytex_root()
+     [1] "C:\\Users\\username\\dev\\TinyTeX"
      ```
-   - install the package
-     ```r
-     > install.packages('tinytex')
-     ```
-   - install TeX and Co.
-     ```r
-     > tinytex::install_tinytex()
-     ```
-* `tidyverse`. Test it by running some of the code from the `dplyr` vignette.
+   - test it, create an RMarkdown document from one of the templates.
+     Compile and test different outputs, i.e. HTML and PDF.
+     1. create a new `temp` folder in the R library (`C:\Users\<user id>\Documents\R\win-library\3.5\temp`)
+     1. create a new environment variable `TMPDIR`, set to `C:\Users\<user id>\Documents\R\win-library\3.5\temp`
+     1. set the correct temp folder in R (use 3.5, 3.6, 4.0 see above installation)
+        ```r
+        > configure.vars="TMPDIR=C:/Users/<user id>/Documents/R/win-library/3.5/temp"
+        ```
+#### The [`tidyverse`](https://www.tidyverse.org/) ecosystems
+The [`tidyverse`]() package includes a collection of R packages, among them
+* [`dplyr`](https://dplyr.tidyverse.org/),  for data manipulation
+* [`ggplot2`](https://ggplot2.tidyverse.org/), for data visualisation
+* [`readr`](https://readr.tidyverse.org/), for data import
+* [`purrr`](https://purrr.tidyverse.org/), for functional programming
+* [`stringr`](https://stringr.tidyverse.org/), for strings manipulation
+* [`lubridate`](https://lubridate.tidyverse.org/), for date/times/periods manipulation
+* ... and more
+as described [here](https://github.com/tidyverse/tidyverse).
+
+Install all of them via
+
+```r
+> install.packages("tidyverse")
+```
 
 ### Other packages
 If you develop an R package you need the following tools (to be checked with IT Service Desk):
