@@ -102,9 +102,9 @@ Version control with `git` (and possible on [GitHub](https://github.com/))
 * [Square](https://squareup.com)'s [Intro to D3.js](https://square.github.io/intro-to-d3/)
   Briefly touches HTML, CSS, Javascript and D3. Just an high level overview, but useful.
 
-* [Fundamentals for D3](http://alignedleft.com/tutorials/d3/fundamentals)
+* [Fundamentals for D3](http://alignedleft.com/tutorials/d3/fundamentals): Very good intro.
 
-  Very good intro.
+* [Observable](https://observablehq.com/@observablehq?tab=collections) notebooks: massive use of D3 and all other kind of web technology. INCREDIBLY useful.
 
 * [How the Web works](https://www.eventedmind.com/classes/how-the-web-works-7f40254c/introduction-how-the-web-works-fd9f78b1)
 
