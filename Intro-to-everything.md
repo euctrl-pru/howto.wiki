@@ -85,11 +85,16 @@ following people like [@hadleywickham](https://twitter.com/hadleywickham),
 
 # Introduction to Git and GitHub, and Unix tools
 
+## Unix
+
 Unix is an example of operating system where automation (via scripting) is the norm.
 * [Unix Workbench](http://seankross.com/the-unix-workbench/) (got it from "[Footholds into Research Programming](http://seankross.com/2017/06/29/Footholds-into-Research-Programming.html)" and there see the very first link to the blog post "[Helping my students overcome command-line bullshittery](http://www.pgbovine.net/command-line-bullshittery.htm)")
 * [Hacker Tools](https://hacker-tools.github.io/)
 
-Version control with `git` (and possible on [GitHub](https://github.com/))
+## Version control
+
+We do version control with `git` (and possibly on [GitHub](https://github.com/))
+
 * [Github Tutorial](https://github.com/lisacharlotterost/talk-slides/blob/master/1608_GithubTutorial.pdf) from [@lisacrost](https://twitter.com/lisacrost)
 * [Happy Git and GitHub for the useR](https://happygitwithr.com/)
 
