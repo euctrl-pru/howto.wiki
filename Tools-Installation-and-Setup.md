@@ -97,11 +97,11 @@ Found compatible gcc from R CMD config CC
      ```
    - test it, create an RMarkdown document from one of the templates.
      Compile and test different outputs, i.e. HTML and PDF.
-     1. create a new `temp` folder in the R library (`C:\Users\<user id>\Documents\R\win-library\3.5\temp`)
-     1. create a new environment variable `TMPDIR`, set to `C:\Users\<user id>\Documents\R\win-library\3.5\temp`
+     1. create a new `temp` folder in the R library (`C:\Users\<user id>\dev\R\win-library\4.0\temp`)
+     1. create a new environment variable `TMPDIR`, set to `C:\Users\<user id>\dev\R\win-library\4.0\temp`
      1. set the correct temp folder in R (use 3.5, 3.6, 4.0 see above installation) and pass it to `install.packages`:
         ```r
-        > configure.vars="TMPDIR=C:/Users/<user id>/dev/R/win-library/3.5/temp"
+        > configure.vars="TMPDIR=C:/Users/<user id>/dev/R/win-library/4.0/temp"
         ```
 #### The [`tidyverse`](https://www.tidyverse.org/) ecosystems
 The [`tidyverse`]() package includes a collection of R packages, among them
