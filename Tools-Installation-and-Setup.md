@@ -37,7 +37,6 @@ The following is needed only if you are going to compile `ROracle`, otherwise as
    - `%OCI_LIB64%`
    - the result of `shortPathName("C:/Program Files/Rtools/mingw_64/bin")` with one single `\`, i.e.  `C:\PROGRA~1\Rtools\mingw_64\bin`
 * Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
-* Set `BINPREF` to `C:/PROGRA~1/Rtools/mingw_$(WIN)/bin/`
 
 
 ## Pre-installed tools and Configuration ##
@@ -63,7 +62,7 @@ Also you should have the right AppBlocker configuration, i.e. no issues when run
 
 ### Checks
 
-* make sure Rtools is installed and can be found by R/RStudio, execute in the R (eventually installe `pkgbuild`):
+* make sure Rtools is installed by IT and can be found by R/RStudio, execute in the R (eventually install `pkgbuild`):
 
 ```
 > install.packages("pkgbuild")
@@ -77,6 +76,12 @@ Found compatible gcc from R CMD config CC
 [1] TRUE
 ```
 
+As per instruction in the [Rtools page (for MS Windows)](https://cran.r-project.org/bin/windows/Rtools/), with IT installation we should have Rtools in the PATH and BIN_PREF correctly setup, so the following should work:
+
+```
+Sys.which("make")
+install.packages("jsonlite", type = "source")
+```
 
 ## Packages
 
@@ -133,7 +138,6 @@ Take a precopiled one from Enrico, otherwise follow on.
 It needs source code compilation, and here are the steps to install it:
 
 * ROracle
-  * see BINPREF above.
   * From within RStudio
     * Check whether you development environment is ok:
       ```shell
