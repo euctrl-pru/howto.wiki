@@ -14,6 +14,3 @@
   - [[Workflow Initialization]]
 - [[Integrator Workflow]]
 - [[Publisher Workflow]]
-
-### Tests
-- [[Cucu]]
