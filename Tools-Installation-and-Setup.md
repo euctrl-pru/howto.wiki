@@ -21,11 +21,16 @@ Set or append to them as follows:
 
 * Set `HOME` to `C:\Users\<user id>`. Of course substitute `<user id>` with you PC account id (**without** the Domain [i.e. `SKY`])
 * Set your proxy password in environment variable `HTTP_PROXY_PASSWORD`
-* (Eventually create and) Set the following environment variables in order for R and unix tools to pick proxy settings up:
+   - Note: if you use special characters in your password (#, $, @, !, etc.), you may have to percent-encode it. To percent-encode your password, replace the special character by the correspondent code. A full list of percent-encoded special characters can be found [here](https://en.wikipedia.org/wiki/Percent-encoding). For example, Password123! becomes Password123%21 ; #Password123 becomes %23Password123 ; Password@123 becomes Password%40123 ; etc.
+
+* **If you do not have special characters in your password** (#, $, @, !, etc.): (Eventually create and) Set the following environment variables in order for R and unix tools to pick proxy settings up:
 
    - `http_proxy` to `http://%USERNAME%:%HTTP_PROXY_PASSWORD%@pac.eurocontrol.int:9512`
    -  `https_proxy` (**Note**: `http://`) to `http://%USERNAME%:%HTTP_PROXY_PASSWORD%@pac.eurocontrol.int:9512`
+* **If you do have special characters in your password** (#, $, @, !, etc.): (Eventually create and) Set the following environment variables in order for R and unix tools to pick proxy settings up (remember to input your percent-encoded password directly into the `http_proxy` and into `https_proxy`:
 
+   - `http_proxy` to `http://%USERNAME%:inputyourpercentencodedpasswordhere@pac.eurocontrol.int:9512`
+   -  `https_proxy` (**Note**: `http://`) to `http://%USERNAME%:inputyourpercentencodedpasswordhere@pac.eurocontrol.int:9512`
 * Set `OSDRIVE` to `C:`
 * Set `R_VERSION` to the major.minor version of R installed by IT, i.e. `R-3.6` if R version is `R-3.6.3` (and **change it whenever we will ask for an upgrade**)
 * Set `R_LIBS_USER` to
