@@ -4,6 +4,7 @@
 - [[Rationale]]
 - [[Tools Installation and Setup]]
 - [[Intro to everything]]
+- [[Survival tricks]]
 
 ### Workflows
 - [[Workflows]]
