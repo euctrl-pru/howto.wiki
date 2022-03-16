@@ -6,6 +6,8 @@
    - [Checks](#checks)
 * [Packages](#packages)
    - [Useful packages](#useful-packages)
+      * TinyTex
+      * renv
    - [Other packages](#other-packages)
    - [Installation from source](#installation-from-source)
 * [Customization](#customization)
