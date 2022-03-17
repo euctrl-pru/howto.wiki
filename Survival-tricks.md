@@ -16,3 +16,17 @@ $ git checkout master
 
 $ git pull
 ```
+
+## Create new branch
+
+We name the new branch '202204-release' in this example.
+
+```shell
+$ git checkout -b 202204-release
+```
+
+## Push the new branch and set the remote as upstream
+
+```shell
+$ git push --set-upstream origin 202204-release
+```
