@@ -30,3 +30,9 @@ $ git checkout -b 202204-release
 ```shell
 $ git push --set-upstream origin 202204-release
 ```
+
+# How to refresh the timestamp of Rmd files
+
+```
+find . -type f -name "*.Rmd" -exec touch {} \; -print
+```
