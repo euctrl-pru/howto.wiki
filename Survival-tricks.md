@@ -36,3 +36,11 @@ $ git push --set-upstream origin 202204-release
 ```
 find . -type f -name "*.Rmd" -exec touch {} \; -print
 ```
+
+
+# How to remove Rmd.lock files with the html production fails files
+
+```
+find . -name "*.Rmd.lock~" -type f -print -delete
+```
+
