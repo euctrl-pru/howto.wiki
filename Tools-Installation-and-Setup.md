@@ -83,6 +83,8 @@ Found compatible gcc from R CMD config CC
 [1] TRUE
 ```
 
+If this returns an error message, make sure IT has whitelisted the dev folder (C:\Users\<user id>\dev).
+
 As per instruction in the [Rtools page (for MS Windows)](https://cran.r-project.org/bin/windows/Rtools/), with IT installation we should have Rtools in the PATH and BIN_PREF correctly setup, so the following should work:
 
 ```
