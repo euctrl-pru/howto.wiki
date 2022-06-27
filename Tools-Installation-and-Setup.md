@@ -61,8 +61,9 @@ IT Help Desk should have already pushed the following tools on your machine:
     > "C:\Program Files\Git\bin\bash.exe" --cd-to-home --login -i
 * [R](https://www.r-project.org/) and [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
 
-(Only needed for compiling `ROracle`)
-* [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html)
+
+* [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html): Via `IT Portal` / `IT Request` / `Software Installation` ask to install `Oracle Instant Client and SDK`.
+Once done set `OCI_LIB64` environment variable to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
 
 Also you should have the right AppBlocker configuration, i.e. no issues when running R packages installed on `C\Users\%USERNAME%\dev\R\win-library\3.5`. See tests from [Useful Packages](#useful-packages).
 
@@ -146,10 +147,7 @@ for example `C:\users\<username>\dev\repos\my_project`.
 #### ROracle
 In order to be able to access our Oracle databases from R, you need to install the `ROracle` package.
 
-Via `IT Portal` / `IT Request` / `Software Installation` ask to install `Oracle Instant Client and SDK`.
-Once done set `OCI_LIB64` environment variable to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
-
-ow, the easiest way to install `ROracle` is to copy the `ROracle` folder in `G:\HQ\dgof-pru\Project\Staff folders\spi\R-4.x` (or `\\sky.corp.eurocontrol.int\DFSRoot\Public\Haren\spi` if you do not have access to `G:\...`) to where your `R_LIBS_USER` points to.
+The easiest way to install `ROracle` is to copy the `ROracle` folder in `G:\HQ\dgof-pru\Project\Staff folders\spi\R-4.x` (or `\\sky.corp.eurocontrol.int\DFSRoot\Public\Haren\spi` if you do not have access to `G:\...`) to where your `R_LIBS_USER` points to.
 (**NOTE**: this is a pre-compiled version for R-4.x if you use R-3.6 see the `R-3.x` folder)
 
 If you insist to compile from source, follow on.
