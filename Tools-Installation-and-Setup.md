@@ -8,6 +8,7 @@
    - [Useful packages](#useful-packages)
       * TinyTex
       * renv
+      * [ROracle](#roracle)
    - [Other packages](#other-packages)
    - [Installation from source](#installation-from-source)
 * [Customization](#customization)
