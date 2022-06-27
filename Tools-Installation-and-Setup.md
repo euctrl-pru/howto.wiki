@@ -36,6 +36,7 @@ Set or append to them as follows:
 * Set `R_VERSION` to the major.minor version of R installed by IT, i.e. `R-3.6` if R version is `R-3.6.3` (and **change it whenever we will ask for an upgrade**)
 * Set `R_LIBS_USER` to
    - `C:\Users\<user>\dev\R\win-library\<R major version>.<R minor version>`  (eventually create the relevant folder: `3.6` for R-3.6.z, `4.0` for R-4.0.z)
+* (if you want to use R from Git Bash terminal) add `C:\Program Files\R\R-4.2.0\bin` to your `Path` environment variable.
 
 The following is needed only if you are going to compile `ROracle`, otherwise ask Enrico for a pre-compiled zip.
 * Append to `Path` (create it if it does not exist)
