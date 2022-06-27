@@ -145,7 +145,7 @@ for example `C:\users\<username>\dev\repos\my_project`.
 #### ROracle
 In order to be able to access our Oracle databases from R, you need to install the `ROracle` package.
 
-The easiest way is to copy the `ROracle` folder in `G:\HQ\dgof-pru\Project\Staff folders\spi\R-4.x` to where your `R_LIBS_USER` points to.
+The easiest way is to copy the `ROracle` folder in `G:\HQ\dgof-pru\Project\Staff folders\spi\R-4.x` (or `\\sky.corp.eurocontrol.int\DFSRoot\Public\Haren\spi` if you do not have access to `G:\...`) to where your `R_LIBS_USER` points to.
 (**NOTE**: this is a pre-compiled version for R-4.x if you use R-3.6 see the `R-3.x` folder)
 
 If you insist to compile from source, follow on.
