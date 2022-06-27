@@ -41,7 +41,6 @@ Set or append to them as follows:
 The following is needed only if you are going to compile `ROracle`, otherwise ask Enrico for a pre-compiled zip.
 * Append to `Path` (create it if it does not exist)
    - the result of `shortPathName("C:/Program Files/Rtools/bin")` with one single `\`, i.e. `C:\PROGRA~1\Rtools\bin\`
-   - `%OCI_LIB64%`
    - the result of `shortPathName("C:/Program Files/Rtools/mingw_64/bin")` with one single `\`, i.e.  `C:\PROGRA~1\Rtools\mingw_64\bin`
 * Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
 
@@ -147,7 +146,10 @@ for example `C:\users\<username>\dev\repos\my_project`.
 #### ROracle
 In order to be able to access our Oracle databases from R, you need to install the `ROracle` package.
 
-The easiest way is to copy the `ROracle` folder in `G:\HQ\dgof-pru\Project\Staff folders\spi\R-4.x` (or `\\sky.corp.eurocontrol.int\DFSRoot\Public\Haren\spi` if you do not have access to `G:\...`) to where your `R_LIBS_USER` points to.
+Via `IT Portal` / `IT Request` / `Software Installation` ask to install `Oracle Instant Client and SDK`.
+Once done set `OCI_LIB64` environment variable to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
+
+ow, the easiest way to install `ROracle` is to copy the `ROracle` folder in `G:\HQ\dgof-pru\Project\Staff folders\spi\R-4.x` (or `\\sky.corp.eurocontrol.int\DFSRoot\Public\Haren\spi` if you do not have access to `G:\...`) to where your `R_LIBS_USER` points to.
 (**NOTE**: this is a pre-compiled version for R-4.x if you use R-3.6 see the `R-3.x` folder)
 
 If you insist to compile from source, follow on.
