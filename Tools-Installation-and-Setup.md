@@ -102,10 +102,10 @@ install.packages("jsonlite", type = "source")
    > install.packages("tinytex")
    ```
 
-* Install the TeXLive as prebuilt by Yihui Xie (we cannot use `tinytex::install_tinytex()` because it will end up in `C:\Users\spi\AppData\Roaming` from which we do not have execution rights):
+* Install the TeXLive as prebuilt by Yihui Xie (we cannot use `tinytex::install_tinytex()` because it will end up in `C:\Users\<username>\AppData\Roaming` from which we do not have execution rights):
    - download the [binary build zip file](https://yihui.org/tinytex/TinyTeX.zip)
    - unzip it in your `dev` folder, i.e. `C:\Users\<username>\dev`
-   - add the path above, ie.e `C:\Users\spi\dev\TinyTeX\bin\win32` to your [PATH environment variable](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup#findeditenv)
+   - add the path above, ie.e `C:\Users\<username>\dev\TinyTeX\bin\win32` to your [PATH environment variable](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup#findeditenv)
    - close and restart RStudio
    - verify
      ```r
