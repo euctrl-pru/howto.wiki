@@ -27,12 +27,12 @@ Set or append to them as follows:
 
 * **If you do not have special characters in your password** (#, $, @, !, etc.): (Eventually create and) Set the following environment variables in order for R and unix tools to pick proxy settings up:
 
-   - `HTTP_PROXY` to `http://%USERNAME%:%HTTP_PROXY_PASSWORD%@pac.eurocontrol.int:9512`
-   -  `HTTPS_PROXY` (**Note**: `http://`) to `http://%USERNAME%:%HTTP_PROXY_PASSWORD%@pac.eurocontrol.int:9512`
+   - `HTTP_PROXY` to `http://inputyourusername:%HTTP_PROXY_PASSWORD%@pac.eurocontrol.int:9512`
+   -  `HTTPS_PROXY` (**Note**: `http://`) to `http://inputyourusername:%HTTP_PROXY_PASSWORD%@pac.eurocontrol.int:9512`
 * **If you do have special characters in your password** (#, $, @, !, etc.): (Eventually create and) Set the following environment variables in order for R and unix tools to pick proxy settings up (remember to input your percent-encoded password directly into the `http_proxy` and into `https_proxy`:
 
-   - `HTTP_PROXY` to `http://%USERNAME%:inputyourpercentencodedpasswordhere@pac.eurocontrol.int:9512`
-   -  `HTTPS_PROXY` (**Note**: `http://`) to `http://%USERNAME%:inputyourpercentencodedpasswordhere@pac.eurocontrol.int:9512`
+   - `HTTP_PROXY` to `http://inputyourusername:inputyourpercentencodedpasswordhere@pac.eurocontrol.int:9512`
+   -  `HTTPS_PROXY` (**Note**: `http://`) to `http://inputyourusername:inputyourpercentencodedpasswordhere@pac.eurocontrol.int:9512`
 * Set `R_VERSION` to the major.minor version of R installed by IT, i.e. `R-3.6` if R version is `R-3.6.3` (and **change it whenever we will ask for an upgrade**)
 * Set `R_LIBS_USER` to
    - `C:\Users\<user>\dev\R\win-library\<R major version>.<R minor version>`  (eventually create the relevant folder: `3.6` for R-3.6.z, `4.0` for R-4.0.z)
