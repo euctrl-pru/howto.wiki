@@ -2,7 +2,7 @@
 
 ### Setup
 - [[Rationale]]
-- [[Tools Installation and Setup]]
+- [[Tools Installation and Setup (For R)]]
 - [[Intro to everything]]
 - [[Survival tricks]]
 
