@@ -16,6 +16,18 @@
 
 
 ## Prerequisites
+### Developing on your computer
+Your computer has likely been activated with the default windows group policy applied. This should be changed to the Windows group policy "SP GG AppLocker ER Dev PC" if you are planning to program in R or Python. Please see that Rainer Koelle agrees with the elevation of group policy to enable you to program. If so please request the following to the IT support team either through [mail](mailto:IT.ServiceDesk@eurocontrol.int): 
+
+>Dear IT Service Desk, 
+>
+>Given my work requirements the currently applied group policy (default) to my provided laptop is inadequate and I cannot fulfill my business requirements. I would like to request to change my group policy to SP GG AppLocker ER Dev PC (similarly as has been done for Quinten Goens, see ticket RITM0160163). 
+> 
+> The business reason: As a (data) analyst at DECMA/AIU/OPS I will be developing code in R, Python and SQL which perform the following purposes: Data processing, data cleaning, data visualizations, reporting, … To do this I will need to have a developer profile as I will need to be able to run these codes and use the necessary libraries. Please make a ticket for this to enable this. 
+> 
+> Kind regards, 
+>
+> Your name 
 
 ### Environment Variables
 
