@@ -4,17 +4,6 @@
    - [Developing on your computer](#developing-on-your-computer)
    - [Installing Environment Manager and IDE](#installing-environment-manager-and-ide)
    - [Environment variables](#environment-variable)
-* [Pre-installed tools and Configuration](#pre-installed-tools-and-configuration)
-   - [Checks](#checks)
-* [Packages](#packages)
-   - [Useful packages](#useful-packages)
-      * TinyTex
-      * renv
-      * [ROracle](#roracle)
-   - [Other packages](#other-packages)
-   - [Installation from source](#installation-from-source)
-* [Customization](#customization)
-* [NEST](#nest)
 
 ## Prerequisites
 ### Developing on your computer
