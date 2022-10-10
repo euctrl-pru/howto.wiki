@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Tools Installation and Setup**
+> [Wiki](Home) ▸ **Tools Installation and Setup (For R)**
 
 * [Prerequisites](#prerequisites)
    - [Environment variables](#environment-variable)
