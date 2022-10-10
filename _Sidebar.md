@@ -3,6 +3,7 @@
 ### Setup
 - [[Rationale]]
 - [[Tools Installation and Setup (For R)]]
+- [[Tools Installation and Setup (For Python)]]
 - [[Intro to everything]]
 - [[Survival tricks]]
 
