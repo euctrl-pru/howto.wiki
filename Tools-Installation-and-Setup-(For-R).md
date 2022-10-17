@@ -59,21 +59,10 @@ The following is needed only if you are going to compile `ROracle`, otherwise as
 
 ## Pre-installed tools and Configuration ##
 
-IT Help Desk should have already pushed the following tools on your machine:
+IT Help Desk should have already pushed the following tools on your machine, if not request them via the IT portal:
 
 * [git](https://gitforwindows.org/)
-  If `Startup` --> `All Programs` --> `Git` --> `Git Bash` triggers a new window that closes immediately, then
-  - pin it to Startup
-  - Right-click / Properties the pinned `Git Bash` and change `Target:` from
-    
-    > "C:\Program Files\Git\git-bash.exe" --cd-to-home
-    
-    to 
-    
-    > "C:\Program Files\Git\bin\bash.exe" --cd-to-home --login -i
 * [R](https://www.r-project.org/) and [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
-
-
 * [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html): Via `IT Portal` / `IT Request` / `Software Installation` ask to install `Oracle Instant Client and SDK`.
 Once done set `OCI_LIB64` environment variable to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
 
