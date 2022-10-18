@@ -48,5 +48,24 @@ The package manager used for Python is anaconda. Create environments for all you
 
 ### Useful packages
 
-* Pandas
-[To be completed
+**Pandas / Numpy / ...**
+To install packages with pip or conda you need to have HTTPS and HTTP environment variables configured (see Installation and Setup (For R). 
+
+**[Traffic](https://github.com/xoolive/traffic)**
+To install the traffic package take the following steps in the anaconda terminal. 
+```bash
+conda config --set channel_priority strict
+conda config --add channels conda-forge
+conda create -n traffic -c conda-forge python=3.9 traffic
+```
+
+To test whether the library works. The following should run without any errors in the anaconda terminal.
+
+```bash
+conda activate traffic
+python
+import traffic
+```
+
+To activate the created `traffic` environment in VS Code please do `CTRL+P` and type `Select: Python interpreter`. 
+
