@@ -49,9 +49,11 @@ The package manager used for Python is anaconda. Create environments for all you
 ### Useful packages
 
 **Pandas / Numpy / ...**
-To install packages with pip or conda you need to have HTTPS and HTTP environment variables configured (see Installation and Setup (For R). 
+
+To install packages with pip or conda you need to have HTTPS and HTTP environment variables configured (see Installation and Setup (For R)). 
 
 **[Traffic](https://github.com/xoolive/traffic)**
+
 To install the traffic package take the following steps in the anaconda terminal. 
 ```bash
 conda config --set channel_priority strict
