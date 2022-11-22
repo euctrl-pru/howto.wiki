@@ -6,6 +6,7 @@
    - [Checks](#checks)
 * [Packages](#packages)
    - [Useful packages](#useful-packages)
+      * Quarto
       * TinyTex
       * renv
       * [ROracle](#roracle)
