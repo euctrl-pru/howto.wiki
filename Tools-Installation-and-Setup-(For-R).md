@@ -45,43 +45,89 @@ Set or append to them as follows:
 
    - `HTTP_PROXY` to `http://inputyourusername:inputyourpercentencodedpasswordhere@pac.eurocontrol.int:9512`
    -  `HTTPS_PROXY` (**Note**: `http://`) to `http://inputyourusername:inputyourpercentencodedpasswordhere@pac.eurocontrol.int:9512`
-* Set `R_VERSION` to the major.minor version of R installed by IT, i.e. `R-3.6` if R version is `R-3.6.3` (and **change it whenever we will ask for an upgrade**)
 * Set `R_LIBS_USER` to
-   - `C:\Users\<user>\dev\R\win-library\<R major version>.<R minor version>`  (eventually create the relevant folder: `3.6` for R-3.6.z, `4.0` for R-4.0.z)
-* (if you want to use R from Git Bash terminal) add `C:\Program Files\R\R-4.2.0\bin` to your `Path` environment variable.
+   - `C:\Users\<user>\dev\R\win-library\<R major version>.x` (eventually create the relevant folder: `3.x` for R-3.x.y, `4.x` for R-4.x.y)
+* (if you want to use R from Git Bash terminal) add `C:\Program Files\R\R-4.x.y\bin` to your `Path` environment variable (fille the correct `x` and `y`).
+* Add the Rtools compilers/tool-chain to your `Path` environment variable, i.e. `C:\Rtools42\x86_64-w64-mingw32.static.posix\bin`
+  (**NOTE**: make sure to use the correct `XY` in `RtoolsXY`)
+* (UNSET/DELETE the `BINPREF` environment variable if ever you had it defined)
 
 The following is needed only if you are going to compile `ROracle`, otherwise ask Enrico for a pre-compiled zip.
-* Append to `Path` (create it if it does not exist)
-   - the result of `shortPathName("C:/Program Files/Rtools/bin")` with one single `\`, i.e. `C:\PROGRA~1\Rtools\bin\`
-   - the result of `shortPathName("C:/Program Files/Rtools/mingw_64/bin")` with one single `\`, i.e.  `C:\PROGRA~1\Rtools\mingw_64\bin`
 * Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
 
 
 ## Pre-installed tools and Configuration ##
 
-IT Help Desk should have already pushed the following tools on your machine, if not request them via the IT portal:
+IT Help Desk should have already pushed the following tools on your machine, if not request them via the `IT Portal` / `IT Request` / `Software Installation`:
 
-* [git](https://gitforwindows.org/)
-* [R](https://www.r-project.org/) and [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
-* [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html): Via `IT Portal` / `IT Request` / `Software Installation` ask to install `Oracle Instant Client and SDK`.
-Once done set `OCI_LIB64` environment variable to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
+* [Git Bash](https://gitforwindows.org/)
+* [R](https://www.r-project.org/)
+* [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
+* [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html)
 
-Also you should have the right AppBlocker configuration, i.e. no issues when running R packages installed on `C\Users\%USERNAME%\dev\R\win-library\3.5`. See tests from [Useful Packages](#useful-packages).
+Once installed set `OCI_LIB64` environment variable to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
+
+Also you should have the right AppBlocker configuration, i.e. no issues when running R packages installed on `C\Users\%USERNAME%\dev\R\win-library\M.x.y` (i.e. `M`=4, `x`=2, `y`=1). See tests from [Useful Packages](#useful-packages).
 
 ### Checks
 
-* make sure Rtools is installed by IT and can be found by R/RStudio, execute in the R (eventually install `pkgbuild`):
+* make sure Rtools is installed by IT and can be found by R/RStudio, execute in the following R lines (eventually install `pkgbuild`):
 
 ```
 > install.packages("pkgbuild")
-> pkgbuild::find_rtools(debug =TRUE)
-Scanning R CMD config CC...
-cc_path: C:/PROGRA~1/Rtools/mingw_64/bin/gcc 
-install_path: C:/PROGRA~1/Rtools 
-VERSION.txt
-Rtools version 3.5.0.4 
-Found compatible gcc from R CMD config CC
+> pkgbuild::find_rtools(debug = TRUE)
+Found in Rtools 4.2 installation folder
 [1] TRUE
+> pkgbuild::has_rtools(TRUE)
+Found in Rtools 4.2 installation folder
+[1] TRUE
+> pkgbuild::check_rtools(TRUE)
+Found in Rtools 4.2 installation folder
+[1] TRUE
+> pkgbuild::rtools_path()
+[1] "C:\\Rtools42/usr/bin"
+> pkgbuild::check_build_tools(TRUE)
+Found in Rtools 4.2 installation folder
+Your system is ready to build packages!
+> pkgbuild::check_compiler(TRUE)
+Trying to compile a simple C file
+Running "C:/PROGRA~1/R/R-42~1.1/bin/x64/Rcmd.exe" SHLIB foo.c
+gcc  -I"C:/PROGRA~1/R/R-42~1.1/include" -DNDEBUG     -I"C:/Rtools42/x86_64-w64-mingw32.static.posix/include"     -O2 -Wall  -std=gnu99 -mfpmath=sse -msse2 -mstackrealign  -c foo.c -o foo.o
+gcc -shared -s -static-libgcc -o foo.dll tmp.def foo.o -LC:/Rtools42/x86_64-w64-mingw32.static.posix/lib/x64 -LC:/Rtools42/x86_64-w64-mingw32.static.posix/lib -LC:/PROGRA~1/R/R-42~1.1/bin/x64 -lR
+ 
+[1] TRUE
+> Sys.getenv("PATH")
+[1] "C:\\Rtools42/x86_64-w64-mingw32.static.posix/bin;C:\\Rtools42/usr/bin;\\usr\\bin;C:\\Program Files\\R\\R-4.2.1\\bin\\x64;C:\\Progra~1\\ODAC\\client\\product\\12.2.0\\client_1;C:\\Progra~1\\ODAC\\client\\product\\12.2.0\\client_1\\bin;C:\\Program Files\\instantclient_12_2;C:\\Rtools42\\usr\\bin\\;C:\\Oracle12c\\product\\12.1.0\\dbhome_1\\bin;C:\\Program Files\\Python39\\Scripts\\;C:\\Program Files\\Python39\\;C:\\PROGRA~2\\Oracle\\product\\12.1.0\\client_1\\bin;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\;C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\;C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\;C:\\Program Files (x86)\\Google\\Cloud SDK\\google-cloud-sdk\\bin;C:\\Program Files\\Git\\cmd;C:\\Program Files\\TortoiseSVN\\bin;C:\\Program Files\\Quarto\\bin;C:\\Program Files (x86)\\Webex\\Plugins;C:\\Program Files\\PuTTY\\;C:\\Program Files\\Microsoft VS Code\\bin;C:\\Users\\spi\\dev;C:\\Users\\spi\\dev\\bin;C:\\Users\\spi\\dev\\quarto-1.2.269\\bin;C:\\PROGRA~1\\INSTAN~1;C:\\Program Files\\R\\R-4.2.1\\bin;C:\\Program Files\\Anaconda3\\Scripts;C:\\Users\\spi\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\spi\\dev\\qpdf-11.1.1-mingw64\\bin;C:\\Users\\spi\\dev\\TinyTeX\\bin\\win32;C:\\Rtools42\\x86_64-w64-mingw32.static.posix\\bin;"
+> Sys.getenv('BINPREF')
+[1] ""
+> sessionInfo()
+R version 4.2.1 (2022-06-23 ucrt)
+Platform: x86_64-w64-mingw32/x64 (64-bit)
+Running under: Windows 10 x64 (build 19044)
+
+Matrix products: default
+
+locale:
+[1] LC_COLLATE=English_United Kingdom.utf8  LC_CTYPE=English_United Kingdom.utf8   
+[3] LC_MONETARY=English_United Kingdom.utf8 LC_NUMERIC=C                           
+[5] LC_TIME=English_United Kingdom.utf8    
+
+attached base packages:
+[1] graphics  grDevices utils     datasets  stats     methods   base     
+
+loaded via a namespace (and not attached):
+ [1] Rcpp_1.0.9        compiler_4.2.1    later_1.3.0       urlchecker_1.0.1 
+ [5] prettyunits_1.1.1 profvis_0.3.7     remotes_2.4.2     tools_4.2.1      
+ [9] digest_0.6.29     pkgbuild_1.3.1    pkgload_1.3.1     memoise_2.0.1    
+[13] lifecycle_1.0.3   rlang_1.0.6       reprex_2.0.2      shiny_1.7.3      
+[17] cli_3.4.1         rstudioapi_0.14   fastmap_1.1.0     withr_2.5.0      
+[21] stringr_1.4.1     fs_1.5.2          htmlwidgets_1.5.4 devtools_2.4.5   
+[25] glue_1.6.2        R6_2.5.1          processx_3.7.0    sessioninfo_1.2.2
+[29] callr_3.7.2       purrr_0.3.5       magrittr_2.0.3    ps_1.7.1         
+[33] promises_1.2.0.1  ellipsis_0.3.2    htmltools_0.5.3   usethis_2.1.6    
+[37] mime_0.12         xtable_1.8-4      httpuv_1.6.6      stringi_1.7.8    
+[41] miniUI_0.1.1.1    cachem_1.0.6      crayon_1.5.2     
+
 ```
 
 If this returns an error message, make sure IT has whitelisted the dev folder `C:\Users\<username>\dev`.
@@ -89,7 +135,6 @@ If this returns an error message, make sure IT has whitelisted the dev folder `C
 As per instruction in the [Rtools page (for MS Windows)](https://cran.r-project.org/bin/windows/Rtools/), with IT installation we should have Rtools in the PATH and BIN_PREF correctly setup, so the following should work:
 
 ```
-Sys.which("make")
 install.packages("jsonlite", type = "source")
 ```
 
