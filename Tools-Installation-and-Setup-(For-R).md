@@ -51,7 +51,8 @@ Set or append to them as follows:
 * (if you want to use R from Git Bash terminal) add `C:\Program Files\R\R-4.x.y\bin` to your `Path` environment variable (fille the correct `x` and `y`).
 * Add the Rtools compilers/tool-chain to your `Path` environment variable, i.e. `C:\Rtools42\x86_64-w64-mingw32.static.posix\bin`
   (**NOTE**: make sure to use the correct `XY` in `RtoolsXY`)
-* (UNSET/DELETE the `BINPREF` environment variable if ever you had it defined)
+* UNSET/DELETE the `BINPREF` _user_ environment variable (if ever you had it defined).
+  **NOTE**: there is a temporary hack, see next section.
 
 The following is needed only if you are going to compile `ROracle`, otherwise ask Enrico for a pre-compiled zip.
 * Set `OCI_LIB64` to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
@@ -63,12 +64,22 @@ IT Help Desk should have already pushed the following tools on your machine, if 
 
 * [Git Bash](https://gitforwindows.org/)
 * [R](https://www.r-project.org/)
+* [Rtools](https://cran.r-project.org/bin/windows/Rtools/rtools42/rtools.html)
 * [RStudio Desktop](https://www.rstudio.com/products/rstudio/)
 * [Oracle SDK](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html)
 
 Once installed set `OCI_LIB64` environment variable to the result of `shortPathName("C:/Program Files/instantclient_12_2")` with one single `\`, i.e. `C:\PROGRA~1\INSTAN~1`
 
 Also you should have the right AppBlocker configuration, i.e. no issues when running R packages installed on `C\Users\%USERNAME%\dev\R\win-library\M.x.y` (i.e. `M`=4, `x`=2, `y`=1). See tests from [Useful Packages](#useful-packages).
+
+### Hacks
+For Rtools, until solved by IT Help Desk, the _system_ environment variable `BINPREF` needs to be unset to have package installation from source working.
+You can do it by adding the following line in your `.Rprofile`
+
+```
+Sys.unsetenv("BINPREF")
+```
+You can edit your personal `.Rprofile` from RStudio issuing `usethis::edit_r_profile()` (of course install the `usethis` package if not present.)
 
 ### Checks
 
