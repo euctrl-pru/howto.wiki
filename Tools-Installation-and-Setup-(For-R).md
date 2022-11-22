@@ -142,6 +142,28 @@ install.packages("jsonlite", type = "source")
 
 ### Useful packages
 
+#### Quarto
+Quarto comes included with RStudio but sometimes you want to use a newer version.
+Then you can
+
+1. download **LATEST** (not _PRE_) release `quarto cli` zip from https://github.com/quarto-dev/quarto-cli/releases, for example quarto-1.2.269-win.zip.
+1. Unzip in C:\Users\<userid>\dev\quarto-1.2.269
+1. Add C:\Users\<userid>\dev\quarto-1.2.269\bin to `Path` environment variable
+
+A nice way to use Quarto is to
+
+1. open a `Git Bash` terminal
+1. go to the folder where you have your quarto document (in bash you use the `cd` [**c**hange **d**irectory] command)
+   ```
+   $ cd /c/Users/spi/dev/repos/my_folder/
+   ```
+1. preview your project
+   ```
+   $ quarto preview
+   ```
+   a browser tab will open on the HTML rendered document
+1. now when you change you `qmd` files in RStudio you browser will refresh automatically 
+
 #### The [`tinytex`](https://yihui.name/tinytex/) and TeX/LaTeX
 * Install the `tinytex` R package, from R/Rstudio console execute:
    ```r
