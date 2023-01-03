@@ -5,6 +5,7 @@
 * [Pre-installed tools and Configuration](#pre-installed-tools-and-configuration)
    - [Checks](#checks)
 * [Packages](#packages)
+   - [Configuration](#configuration)
    - [Useful packages](#useful-packages)
       * Quarto
       * TinyTex
@@ -151,6 +152,14 @@ install.packages("jsonlite", type = "source")
 ```
 
 ## Packages
+
+### Configuration
+
+**MANDATORY**: install {usethis} and run
+
+```r
+usethis::use_blank_slate(scope = c("user", "project"))
+```
 
 ### Useful packages
 
