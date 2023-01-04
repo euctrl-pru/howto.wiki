@@ -185,6 +185,11 @@ A nice way to use Quarto is to
    a browser tab will open on the HTML rendered document
 1. now when you change you `qmd` files in RStudio you browser will refresh automatically 
 
+Useful packages and extensions and links:
+
+* [QuartoStamp](https://matt-dray.github.io/quartostamp/)
+* [Awesome Quarto](https://github.com/mcanouil/awesome-quarto)
+
 #### The [`tinytex`](https://yihui.name/tinytex/) and TeX/LaTeX
 * Install the `tinytex` R package, from R/Rstudio console execute:
    ```r
