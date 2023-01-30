@@ -7,10 +7,10 @@
 * [Packages](#packages)
    - [Configuration](#configuration)
    - [Useful packages](#useful-packages)
-      * Quarto
+      * [Quarto](#quarto)
       * TinyTex
-      * Plotly
-      * renv
+      * [Plotly](#using-plotly-in-R)
+      * [renv](#renv)
       * [ROracle](#roracle)
    - [Other packages](#other-packages)
    - [Installation from source](#installation-from-source)
