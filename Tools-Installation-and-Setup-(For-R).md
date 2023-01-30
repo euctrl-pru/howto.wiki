@@ -9,6 +9,7 @@
    - [Useful packages](#useful-packages)
       * Quarto
       * TinyTex
+      * Plotly
       * renv
       * [ROracle](#roracle)
    - [Other packages](#other-packages)
@@ -237,6 +238,42 @@ Let the cache location point to `C:\Users\<username>\dev\renv` via the environme
 
 Also if you are using `renv` in a project you need to host it in a folder under your `C:\users\<username>\dev`,
 for example `C:\users\<username>\dev\repos\my_project`.
+
+#### Using plotly in R 
+Exporting plots to image in plotly (for R) is not quite so easy. To do so you need to install `Anaconda` via the ServiceNow IT portal in EUROCONTROL. Once this is installed successfully you can use the following code to inititialize a conda environment with the right packages:
+
+```r
+library(reticulate)
+
+# Initialize a conda environment to use Kaleido
+reticulate::conda_install('r-reticulate', 'python-kaleido')
+reticulate::conda_install('r-reticulate', 'plotly', channel = 'plotly')
+```
+
+If this works successfully you can now create any graphs and save them using the `save_image` function from the plotly package. Note that, you need to use the plotly developer branch which has been patched by Quinten. You can install this patched branch as follows: 
+
+```r
+devtools::install_github("quinten-goens/plotly.R@fix/kaleido-export-bug")
+``` 
+
+Once this is installed you can output a graph to an image as follows:
+
+```r
+# Import libraries
+library(plotly)
+library(reticulate)
+
+# Create example plot
+fig <- plot_ly(midwest, x = ~percollege, color = ~state, type = "box")
+
+# Simulate a conda environment to use Kaleido
+reticulate::use_condaenv('r-reticulate')
+
+# Save the figure
+save_image(fig,file="image.png", height=500, width=700)
+```
+
+If you have any issues.. Make sure your Anaconda version is up to date and that you have initialized the `r-reticulate` environment as described above with the `plotly` and `kaleido-python` packages.
 
 #### ROracle
 In order to be able to access our Oracle databases from R, you need to install the `ROracle` package.
