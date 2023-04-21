@@ -8,7 +8,7 @@
    - [Configuration](#configuration)
    - [Useful packages](#useful-packages)
       * [Quarto](#quarto)
-      * TinyTex
+      * [TinyTex](#the-tinytex-and-texlatex)
       * [Plotly](#using-plotly-in-R)
       * [renv](#renv)
       * [ROracle](#roracle)
