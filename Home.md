@@ -1,3 +1,3 @@
-Welcome to the euctrl-pru portal source wiki!
+Welcome to the AIU organization source wiki!
 
-This wiki site describes the organization of repository for the portal of the PRU.
+This wiki site provides useful information for the setup of repos or IT for development in AIU.
