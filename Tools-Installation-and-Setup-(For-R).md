@@ -12,6 +12,7 @@
       * [Plotly](#using-plotly-in-R)
       * [renv](#renv)
       * [ROracle](#roracle)
+      * [Hugo](#hugo)
    - [Other packages](#other-packages)
    - [Installation from source](#installation-from-source)
 * [Customization](#customization)
@@ -337,6 +338,12 @@ It needs source code compilation, and here are the steps to install it:
       > dbDisconnect(con)
       ```
 
+# Hugo
+You need to install hugo to work with the portal. 
+```
+> options(blogdown.hugo.dir = 'C:\\Users\\<user>\\dev\\R\\win-library\\R-4.2.1')
+> blogdown::install_hugo("0.92.1")
+```
 
 ### Other packages
 If you develop an R package you need the following tools (to be checked with IT Service Desk):
