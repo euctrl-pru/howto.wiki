@@ -338,7 +338,7 @@ It needs source code compilation, and here are the steps to install it:
       > dbDisconnect(con)
       ```
 
-# Hugo
+### Hugo
 You need to install hugo to work with the portal. 
 ```
 > options(blogdown.hugo.dir = 'C:\\Users\\<user>\\dev\\R\\win-library\\R-4.2.1')
