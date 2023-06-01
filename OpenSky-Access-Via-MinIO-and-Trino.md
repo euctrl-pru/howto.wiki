@@ -4,7 +4,7 @@ This guide will walk you through setting up access to the new MinIO/Trino infras
 
 ## Getting Started
 
-1. Let **Allan** know that you want to be a beta tester.
+1. Let **Allan Tart** know that you want to be a beta tester for MinIO/Trino. Send the following email to tart@opensky-network.org:
 
 2. Create an account at [OpenSky Network Auth](https://auth.opensky-network.org/auth/realms/opensky-network/account/) and inform Allan so he can grant you access.
 
@@ -12,7 +12,7 @@ This guide will walk you through setting up access to the new MinIO/Trino infras
 
 Install the MinIO Client (mc) based on your operating system:
 
-- For Windows: [MinIO Client for Windows](https://min.io/docs/minio/windows/reference/minio-mc.html?ref=docs#install-mc). After installation, ensure the MinIO binary is in your PATH. Example path `C:\Users\spi\dev\bin`.
+- For Windows: [MinIO Client for Windows](https://min.io/docs/minio/windows/reference/minio-mc.html?ref=docs#install-mc). After installation, ensure the MinIO binary is in your PATH. Example path `C:\Users\<username>\dev\bin`.
 
 - For Linux: Run the following commands:
   ```shell
