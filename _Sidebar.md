@@ -6,6 +6,7 @@
 - [[Tools Installation and Setup (For Python)]]
 - [[Intro to everything]]
 - [[Survival tricks]]
+- [[OpenSky Access Via MinIO and Trino]]
 
 ### Workflows
 - [[Workflows]]
