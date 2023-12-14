@@ -1,5 +1,9 @@
 > [Wiki](Home) ▸ **Contributor Workflow**
 
+This is where the preparation of the next release happens. You typically add new content or update existing pages.
+
+One important part is refreshing of *monthly* dataset for maps or dashboards, see [[Keep Frankenstein alive]] for details.
+
 
 # Precondition
 You have already a cloned the repo and it is up to date with latest master.
@@ -15,7 +19,7 @@ $ cd repos/website
 
 ## Release Development Branch Setup
 
-Create a release development branch (**convention**:
+If not already done remotely , create a local release development branch (**convention**:
 `<4-digit-year><2-digit-month>-release`, i.e. `201605-release`):
 
 ```shell
@@ -30,14 +34,14 @@ or track and contribute on the already created release development branch
 (201606-release) $
 ```
 
+(You can also easily switch to the relevant branch in RStudio)
 
 
 # Steps
 
 ## Development
 
-1. implement your feature, one step at a time, one small digestible chunk at a
-   time.
+1. implement your feature, one step at a time, **one small digestible chunk at a time**.
 
 1. [[test locally|Local Testing]], i.e. generate the site and see that your
    feature is ok (and the rest has not been broken!)
