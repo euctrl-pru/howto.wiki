@@ -10,12 +10,21 @@ For more complicated productions, release-like, we could adopt [GitFlow](https:/
 
 We have one source repository:
 
-1. `portal`: where we define the structure and content of the site. To do so we use the ([Hugo](https://gohugo.io/)) framework. 
+* [`aiu-portal`](https://github.com/euctrl-pru/aiu-portal): where we define the structure and content of the site. To do so we use the ([Hugo](https://gohugo.io/)) framework. 
 
+The repo typically has 3 branches:
+
+1. `master`: this is the **production** branch and reflects what is being publicly visible on the web.
+1. `<4-digit-year><2-digit-month>-release`: the branch where we work on next release version of the portal.
+   Opening a Pull Request on this branch triggers the creation of a preview by Netlify at something like
+   `https://deploy-preview-##--aiu-portal.netlify.app/` where `##` is the number of the PR.
+1. `<4-digit-year><2-digit-month>-release-fix<whatever>`: a typically short-lived branch where we prepare a fix for production.
+
+For experiments or studies of new features we can create other branches.
 
 ## Workflows
 
-We have 3 types of activities:
+We have 3 types of routine activities:
 
 * development of next portal release
 * fix of currently published release
@@ -29,7 +38,7 @@ of a *Maintainer* in a branch (of latest `master`) conventionally named
 `<4-digit-year><2-digit-month>-release-fix<whatever>`, i.e. `201606-release-fix-DO-IT`.
 
 The publication of (a fix of) a release is triggered by a team member playing the role of *Integrator*
-and performed automatically by TravisCI/Netlify web services.
+and performed automatically by Netlify web services.
 
 The following diagram summarizes where and who does what:
 ![Workflows](images/workflows.png)
@@ -46,7 +55,7 @@ This workflow is further elaborated in the [[Contributor Workflow]] page.
 
 ### Maintainer Workflow
 
-The maintainer workflow deals with the development of fixes or updates between releases.
+The maintainer workflow deals with the development of fixes or (somewhat urgent) updates between releases.
 We work in a branch conventionally named `<4-digit-year><2-digit-month>-release-fix<something>`, i.e. `201605-release-fixME` for an update of published May 2016 release (while we are developing the June release).
 
 This workflow is further elaborated in the [[Maintainer Workflow]] page.
