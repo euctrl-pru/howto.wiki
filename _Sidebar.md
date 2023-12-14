@@ -13,6 +13,7 @@
 - [[Blogdown workflow]]
 - [[Contributor Workflow]]
   - [[Workflow Initialization]]
+  - [[Keep Frankenstein alive]]
 - [[Maintainer Workflow]]
   - [[Workflow Initialization]]
 - [[Integrator Workflow]]
