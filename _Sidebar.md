@@ -18,3 +18,4 @@
   - [[Workflow Initialization]]
 - [[Integrator Workflow]]
 - [[Publisher Workflow]]
+- [[Aviation Intelligence Portal Release Workflow]]
