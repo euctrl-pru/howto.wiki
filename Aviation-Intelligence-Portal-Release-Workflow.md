@@ -1,4 +1,7 @@
 # Aviation Intelligence Portal Release Workflow
+
+Note: All files which should be edited are referenced in the GitHub repo using a GitHub URL. Note that all changes should happen locally first on your computer, don't edit files directly on GitHub. These URLs are just to point you in the right direction on your local cloned repo file structure. 
+
 ## Step 1: Organize a Portal Release meeting
 
 * **What:** We have a monthly planning meeting for the next release.
@@ -25,14 +28,26 @@
   3. Prepare Pull Request for colleagues to see the the deploy preview on Netlify
 
 ## Step 3: Colleagues will update release branch based on the work plan
+* **What:** Colleagues will update the website according to the workplan. 
+* **File:** Depending on workplan.
+* **Who:** ES, HH, QG, OAO, NC, DB
 
 ## Step 4: Perform monthly RMarkdown website updates
 ### Task A: Update the carousel on the landing page
-[tbd] 
+* **What:** The carousel on the [ansperformance.eu landing page](https://ansperformance.eu/) under [What's new?](https://ansperformance.eu/#what%E2%80%99s-new) is updated every month with the latest news items (these should be identical to the release email).
+* **File:** The code to be edited can be found under [content/](https://github.com/euctrl-pru/aiu-portal/blob/master/content/_index.Rmd). You can modify the elements under `<div class="carousel-inner">`. You need to modify the `_index.Rmd` and then render the `_index.html` and push both changed files. 
+* **Image(s):** The images go under [static/images/landing](https://github.com/euctrl-pru/aiu-portal/tree/master/static/images/landing). Don't forget to commit these files as well. 
+* **Who:** Portal Release Master(s)
+
 ### Task B: Update the download file dates
-[tbd]
+* **What:** The periods on the [ansperformance.eu Data Page](https://ansperformance.eu/data/) needs to have the dates under `Period` to be updated. 
+* **File:** The dates are entered into the data page dynamically. They are read from [this YAML file](https://github.com/euctrl-pru/aiu-portal/blob/master/data/dwnld.yml). Instructions in the file have been added for each data item, some need to be updated monthly (M) and others are updated to the previous month (M-1) as they are updated with one month delay.
+* **Who:** Portal Release Master(s)
+
 ### Task C: Add any publications which are being done (if not already done by colleagues)
-[tbd]
+* **What:** When there is a new publication which should go under [Publications](https://ansperformance.eu/publications/) the necessary steps should be taken to add this on the portal. 
+* **File:** Depending on the publication you need to modify the right file (see URL structure which corresponds to the file structure under [/content/publications](https://github.com/euctrl-pru/aiu-portal/tree/master/content/publications). 
+* **Who:** Portal Release Master(s)
 
 ## Step 5: Write Portal Release Newsletter
 [tbd]
