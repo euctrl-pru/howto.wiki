@@ -49,6 +49,18 @@ Note: All files which should be edited are referenced in the GitHub repo using a
 * **File:** Depending on the publication you need to modify the right file (see URL structure which corresponds to the file structure under [/content/publications](https://github.com/euctrl-pru/aiu-portal/tree/master/content/publications). 
 * **Who:** Portal Release Master(s)
 
+
+### Task D: Update the header and footer of the HTML pages
+* **What:** There are four HTML pages that are separate from the [Portal](https://ansperformance.eu/). They are all stored in a Network drive (i.e. not stored on GitHub).
+* **File:** If the HTML page navigation, header and footer do not match the [main Portal](https://ansperformance.eu/) page then the HTML header/footer pages in the following four locations must be changed. 
+  1. [Economics](https://www.eurocontrol.int/Economics/DailyDelay-ACCs.html) page: \\ihx-vdm05\LIVE_var_www_Economics$
+  2. [ACE](https://www.eurocontrol.int/ACE/ACE-Home.html) page: \\ihx-vdm05\LIVE_var_www_ACE$
+  3. [Service Units](https://www.eurocontrol.int/ServiceUnits/Dashboard/EnRouteUnitRates.html) page: \\ihx-vdm05\LIVE_var_www_ServiceUnits$
+  4. [Daily Briefing](https://www.eurocontrol.int/Economics/DailyBriefing/General.html) page: \\ihx-vdm05\LIVE_var_www_Economics$\DailyBriefing
+* **Who:** Portal Release Master(s)
+
+
+
 ## Step 5: Write Portal Release Newsletter
 [tbd]
 
