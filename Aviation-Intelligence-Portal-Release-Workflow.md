@@ -62,26 +62,37 @@ Note: All files which should be edited are referenced in the GitHub repo using a
 
 
 ## Step 5: Write Portal Release Newsletter
-[tbd]
+### Go to the [Salesforce Marketing Cloud](https://mcs25kjb4-zp2x48mn5blp8ksl24.login.exacttarget.com/sso/eb3f153c2d20403d361e6f6a27403e6b53292b305b3a360a2e20201b7a7342737637067d681179726d19797114786835502b720978276757792741797031017f6a587170660c7a7d) page (preferably on the Firebox browser).
+ * Click on _Email Studio_ &rarr; _Email_ &rarr; _Content_ &rarr; _AIU Newsletter_ (_my emails_ -> _EGSD_ -> _Newsletters_ -> _AIU Newsletter_).
+ * Duplicate the previous month's AIU Newsletter.
+ * You can create a folder in the _AIU Portal_ &rarr; _Whats New_ section on this [SharePoint page](https://eurocontrol.sharepoint.com/sites/ECTL-AviationIntelligenceUnit) to save the email images for the Portal release.
 
-## Step 6: Send out pre-release Newsletter for approval to HoU
-[tbd]
+## Step 6: Send out a pre-release Newsletter for approval to HoU
+* **What:** Send out a pre-release email to the Head of Unit and team leaders in the AIU.
+* **When:** The day before the Portal release.
+* **How:**  
+  1. Edit the Newsletter on [Salesforce](https://mcs25kjb4-zp2x48mn5blp8ksl24.login.exacttarget.com/sso/eb3f153c2d20403d361e6f6a27403e6b53292b305b3a360a2e20201b7a7342737637067d681179726d19797114786835502b720978276757792741797031017f6a587170660c7a7d), go to _Preview and Test_ &rarr; _Test Send_ (make sure you check that you are sending it to your email address) &rarr; _Send Test_
+
+  <img src="https://github.com/user-attachments/assets/da4cae5b-8657-418d-b950-a78858d5b3ff" alt="Alt Text" width="200" height="600">
+
+  2. Once the preview email arrives in your inbox and the format looks correct, then you can forward the preview email to the HoU and team leaders in the AIU.
 
 ## Step 7: Incorporate feedback into Newsletter 
 [tbd]
 
 ## Step 8: Perform monthly data updates
 ### Task A: Excel files
-  1. Check whether all excel files are updated 
-  2. Copy excel files from point A to B
+  1. Check whether all [excel files](https://eurocontrol.sharepoint.com/sites/ECTL-AviationIntelligenceUnit) (_AIU Portal_ &rarr; _Download data files_) are updated
+  2. Copy excel files from point A (SharePoint) to B (\\ihx-vdm05\LIVE_var_www_performance$\data\download\xls)
+
 Note 1: The excel files are updated by HH (with the exception of the CO2 data). 
 Note 2: CO2 data is typically updated a few days after the portal release date due to the delay in data provision. You will need to perform a fix. 
 
 ### Task B: CSV files
-  1. Check whether all excel files are updated 
-  2. Copy excel files from point A to B
+  1. Check whether all [csv files](https://eurocontrol.sharepoint.com/sites/ECTL-AviationIntelligenceUnit) (_AIU Portal_ &rarr; _Download data files_ &rarr; _csv_) are updated
+  2. Copy csv files from point A (SharePoint) to B (\\ihx-vdm05\LIVE_var_www_performance$\data\download\csv)
 
-Note 1: The excel files are updated by ES. 
+Note 1: The csv files are updated by ES. 
 
 ## Step 9: Publish portal by merging to main
 ```shell
