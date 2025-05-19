@@ -53,10 +53,10 @@ Note: All files which should be edited are referenced in the GitHub repo using a
 ### Task D: Update the header and footer of the HTML pages
 * **What:** There are four HTML pages that are separate from the [Portal](https://ansperformance.eu/). They are all stored in a Network drive (i.e. not stored on GitHub).
 * **File:** If the HTML page navigation, header and footer do not match the [main Portal](https://ansperformance.eu/) page then the HTML header/footer pages in the following four locations must be changed. 
-  1. [Economics](https://www.eurocontrol.int/Economics/DailyDelay-ACCs.html) page: \\ihx-vdm05\LIVE_var_www_Economics$
-  2. [ACE](https://www.eurocontrol.int/ACE/ACE-Home.html) page: \\ihx-vdm05\LIVE_var_www_ACE$
-  3. [Service Units](https://www.eurocontrol.int/ServiceUnits/Dashboard/EnRouteUnitRates.html) page: \\ihx-vdm05\LIVE_var_www_ServiceUnits$
-  4. [Daily Briefing](https://www.eurocontrol.int/Economics/DailyBriefing/General.html) page: \\ihx-vdm05\LIVE_var_www_Economics$\DailyBriefing
+  1. [Economics](https://www.eurocontrol.int/Economics/DailyDelay-ACCs.html) page: \\\\ihx-vdm05\LIVE_var_www_Economics$
+  2. [ACE](https://www.eurocontrol.int/ACE/ACE-Home.html) page: \\\\ihx-vdm05\LIVE_var_www_ACE$
+  3. [Service Units](https://www.eurocontrol.int/ServiceUnits/Dashboard/EnRouteUnitRates.html) page: \\\\ihx-vdm05\LIVE_var_www_ServiceUnits$
+  4. [Daily Briefing](https://www.eurocontrol.int/Economics/DailyBriefing/General.html) page: \\\\ihx-vdm05\LIVE_var_www_Economics$\DailyBriefing
 * **Who:** Portal Release Master(s)
 
 
@@ -84,14 +84,14 @@ Note: All files which should be edited are referenced in the GitHub repo using a
 ## Step 8: Perform monthly data updates
 ### Task A: Excel files
   1. Check whether all [excel files](https://eurocontrol.sharepoint.com/sites/ECTL-AviationIntelligenceUnit) (_AIU Portal_ &rarr; _Download data files_) are updated
-  2. Copy excel files from point A (SharePoint) to B (\\ihx-vdm05\LIVE_var_www_performance$\data\download\xls)
+  2. Copy excel files from point A (SharePoint) to B (\\\\ihx-vdm05\LIVE_var_www_performance$\data\download\xls)
 
 Note 1: The excel files are updated by HH (with the exception of the CO2 data). 
 Note 2: CO2 data is typically updated a few days after the portal release date due to the delay in data provision. You will need to perform a fix. 
 
 ### Task B: CSV files
   1. Check whether all [csv files](https://eurocontrol.sharepoint.com/sites/ECTL-AviationIntelligenceUnit) (_AIU Portal_ &rarr; _Download data files_ &rarr; _csv_) are updated
-  2. Copy csv files from point A (SharePoint) to B (\\ihx-vdm05\LIVE_var_www_performance$\data\download\csv)
+  2. Copy csv files from point A (SharePoint) to B (\\\\ihx-vdm05\LIVE_var_www_performance$\data\download\csv)
 
 Note 1: The csv files are updated by ES. 
 
