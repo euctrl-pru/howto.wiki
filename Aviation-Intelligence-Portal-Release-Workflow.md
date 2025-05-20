@@ -78,9 +78,9 @@ Note: All files which should be edited are referenced in the GitHub repo using a
 
   2. Once the preview email arrives in your inbox and the format looks correct, then you can forward the preview email to the HoU and team leaders in the AIU.
 
-## Step 7: Incorporate feedback and send out the Newsletter 
+## Step 7: Incorporate feedback into Newsletter 
 
-For changing the content of the email and sending it you can refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46).
+For changing the content of the email you can refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46).
 
 ## Step 8: Perform monthly data updates
 ### Task A: Excel files
@@ -114,7 +114,8 @@ $ git push origin --follow-tags master
 ```
 
 ## Step 10: Send out Newsletter
-[tbd]
+ 
+For sending the email you can refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46).
 
 ## Step 11: Publish CO2 data
 [tbd]
