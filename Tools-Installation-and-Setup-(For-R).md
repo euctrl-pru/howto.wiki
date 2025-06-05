@@ -343,7 +343,30 @@ You need to install hugo to work with the portal.
 ```
 > options(blogdown.hugo.dir = 'C:\\Users\\<user>\\dev\\R\\win-library\\R-4.2.1')
 > blogdown::install_hugo("0.92.1")
+> blogdown:::preview_site()
 ```
+Note:
+If the above steps do not work, then 
+   1. you can download hugo manually from [this page](https://github.com/gohugoio/hugo/releases?page=16) (you might need to go forward or back a page to find v0.92.1). Download `hugo_0.92.1_Windows-64bit.zip`
+   <p align="center">
+   <img src="https://github.com/user-attachments/assets/9a7ffa98-5d49-406f-a3a1-ce1160293453" width="500" >
+   </p>
+   <p align="center">
+   <img src="https://github.com/user-attachments/assets/60c5dd06-384e-47e0-af5a-25ab9d859a6b"width="500">
+   </p>
+
+  2. Unzip the files.
+  3. Create a folder called `hugo_0.92.1` in `C:\\Users\\<user>\\dev` and add the `hugo.exe` file to it.
+  <kbd>
+  <img src="https://github.com/user-attachments/assets/6337c577-da7b-4a55-951b-1eb183d3319b" width="500">
+  </kbd>
+    
+  4. Run the following code in R.
+```
+> options(blogdown.hugo.dir = 'C:\\Users\\<user>\\dev\\hugo_0.92.1')
+> blogdown:::preview_site()
+```
+
 
 ### Other packages
 If you develop an R package you need the following tools (to be checked with IT Service Desk):
