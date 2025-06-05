@@ -24,6 +24,7 @@ The project is setup to have the generated HTML file put in `../pru-portal-gener
 
 1. set the `blogdown.hugo.dir` option accordingly, see [Appendix D 1](https://bookdown.org/yihui/blogdown/more-global-options.html#) of the Blogdown book.
 
+For more information, [go here.](https://github.com/euctrl-pru/howto/wiki/Tools-Installation-and-Setup-%28For-R%29#hugo)
 
 ## Local setup
 
