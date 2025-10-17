@@ -139,6 +139,8 @@ $ git tag -af v9.8.1 -m "August 2023 full release"
 $ git push origin --follow-tags master
 ```
 
+Choose the tag according to the month number and start from 0 (ex.: v.9.8.0 for August), except if the tag was used already.
+
 ## Step 10: Send out Newsletter
  
 For sending the email you can refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46).
