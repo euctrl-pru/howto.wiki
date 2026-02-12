@@ -146,6 +146,7 @@ When you are ready to send the Newsletter in Salesforce,
   1. Click on the "send" button.
 
 <img src="https://github.com/user-attachments/assets/b245d43c-7826-41e2-bda1-cf33ecbe2b64" height="150" >
+
   2. Select "EUROCONTROL AIU Newsletter" as the SAVED SEND CLASSIFICATION.
 
 <img src="https://github.com/user-attachments/assets/988eab6e-b787-4a24-8076-e475dea6942b" height="150" >
