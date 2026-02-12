@@ -142,8 +142,17 @@ $ git push origin --follow-tags master
 Choose the tag according to the month number and start from 0 (ex.: v.9.8.0 for August), except if the tag was used already.
 
 ## Step 10: Send out Newsletter
- 
-For sending the email you can refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46).
+When you are ready to send the Newsletter in Salesforce, 
+1. Click on the "send" button
+<img src="https://github.com/user-attachments/assets/b245d43c-7826-41e2-bda1-cf33ecbe2b64" width="600" height="300" >
+2. Select "EUROCONTROL AIU Newsletter" as the SAVED SEND CLASSIFICATION
+<img src="https://github.com/user-attachments/assets/988eab6e-b787-4a24-8076-e475dea6942b" width="600" height="300" >
+3. In the SELECT AUDIENCE section, click on Salesforce Campaigns and search for "AIU Newsletter". Click on "AIU Newsletter" and drag and drop it into the Targeted box.
+<img src="https://github.com/user-attachments/assets/16c5730b-429e-4d6f-9e59-cd87a6c2509c" width="600" height="300" >
+4. For CONFIGURE DELIVERY, you can send it immediately.
+5. Finally, tick "This information is correct and this email is ready to send." and then click "send".
+
+For sending the email you can also refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46).
 
 ## Step 11: Publish CO2 data
 [tbd]
