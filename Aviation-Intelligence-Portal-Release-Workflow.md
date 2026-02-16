@@ -76,7 +76,8 @@ Note: All files which should be edited are referenced in the GitHub repo using a
 
   <img src="https://github.com/user-attachments/assets/da4cae5b-8657-418d-b950-a78858d5b3ff" height="600">
 
-  2. Once the preview email arrives in your inbox and the format looks correct, then you can forward the preview email to the HoU and team leaders in the AIU.
+  2. Once the preview email arrives in your inbox and the format looks correct*, then you can forward the preview email to the HoU and team leaders in the AIU.
+* Make sure you check the formatting in both Classic Outlook (search for it in the Windows search bar) and the new Outlook. Classic Outlook highlights formatting issues, whereas the new Outlook often displays the formatting as correct even when issues exist.
 
 ## Step 7: Incorporate feedback into Newsletter 
 
