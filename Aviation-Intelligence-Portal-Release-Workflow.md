@@ -76,9 +76,15 @@ Note: All files which should be edited are referenced in the GitHub repo using a
 
   <img src="https://github.com/user-attachments/assets/da4cae5b-8657-418d-b950-a78858d5b3ff" height="600">
 
-  2. Once the preview email arrives in your inbox and the format looks correct<sup>1</sup>, then you can forward the preview email to the HoU and team leaders in the AIU.
+  2. Once the preview email arrives in your inbox and the format looks correct<sup>1</sup> <sup>2</sup>, then you can forward the preview email to the HoU and team leaders in the AIU.
 
 <sup>1</sup> _Make sure you check the formatting in both **Classic Outlook** (search for it in the Windows search bar) and the **new Outlook**. Classic Outlook highlights formatting issues, whereas the new Outlook often displays the formatting as correct even when issues exist._
+
+<sup>2</sup> _Make sure all your images have width="270". You can check this in the HTML section._
+
+
+&nbsp;&nbsp;<img  height="250" alt="image" src="https://github.com/user-attachments/assets/248fb017-66fd-41ba-acde-d662841c3561" />
+
 
 ## Step 7: Incorporate feedback into Newsletter 
 
@@ -144,7 +150,7 @@ $ git push origin --follow-tags master
 Choose the tag according to the month number and start from 0 (ex.: v.9.8.0 for August), except if the tag was used already.
 
 ## Step 10: Send out Newsletter
-When you are ready to send the Newsletter in Salesforce, 
+When you are ready to send the Newsletter in Salesforce<sup>1</sup>, 
   1. Click on the "send" button.
 
 <img src="https://github.com/user-attachments/assets/b245d43c-7826-41e2-bda1-cf33ecbe2b64" height="150" >
@@ -161,6 +167,10 @@ When you are ready to send the Newsletter in Salesforce,
   5. Finally, tick "This information is correct and this email is ready to send." and then click "send".
 
 For sending the email you can also refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46).
+
+<sup>1</sup> _Make sure all your images have width="270". You can check this in the HTML section._
+
+&nbsp;&nbsp;<img  height="250" alt="image" src="https://github.com/user-attachments/assets/248fb017-66fd-41ba-acde-d662841c3561" />
 
 ## Step 11: Publish CO2 data
 [tbd]
