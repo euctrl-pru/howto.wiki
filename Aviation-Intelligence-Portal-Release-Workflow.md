@@ -62,7 +62,7 @@ Note: All files which should be edited are referenced in the GitHub repo using a
 
 
 ## Step 5: Write Portal Release Newsletter
-### Go to the [Salesforce Marketing Cloud](https://mcs25kjb4-zp2x48mn5blp8ksl24.login.exacttarget.com/sso/eb3f153c2d20403d361e6f6a27403e6b53292b305b3a360a2e20201b7a7342737637067d681179726d19797114786835502b720978276757792741797031017f6a587170660c7a7d) page (preferably on the Firebox browser).
+### Go to the [Salesforce Marketing Cloud](https://mcs25kjb4-zp2x48mn5blp8ksl24.login.exacttarget.com/sso/eb3f153c2d20403d361e6f6a27403e6b53292b305b3a360a2e20201b7a7342737637067d681179726d19797114786835502b720978276757792741797031017f6a587170660c7a7d) page (preferably on the Firefox browser).
  * Click on _Email Studio_ &rarr; _Email_ &rarr; _Content_ &rarr; _AIU Newsletter_ (_my emails_ -> _EGSD_ -> _Newsletters_ -> _AIU Newsletter_).
  * Duplicate the previous month's AIU Newsletter.
  * You can create a folder in the _AIU Portal_ &rarr; _Whats New_ section on this [SharePoint page](https://eurocontrol.sharepoint.com/sites/ECTL-AviationIntelligenceUnit) to save the email images for the Portal release.
