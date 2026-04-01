@@ -33,6 +33,22 @@ Your computer has likely been activated with the default windows group policy ap
 >
 > Your name 
 
+### Check if you have the applocker 
+
+Using powershell run the following command: 
+
+`[xml](Get-AppLockerPolicy -Effective -Xml) | Select-Xml "//FilePathRule[contains(Conditions/FilePathCondition/@Path,'Dev')]" | ForEach-Object { "$($_.Node.Name) => $($_.Node.Action)" }`
+
+If you have the Applocker Dev profile it will output: 
+
+`All DLLs located in %OSDRIVE%\Users\*\Dev\* => Allow`
+
+`All files located in %OSDRIVE%\Users\*\Dev\* => Allow`
+
+`All scripts located in %OSDRIVE%\Users\*\Dev\* => Allow`
+
+Otherwise it outputs nothing. 
+
 ### Environment Variables
 
 Find the panel where to [edit the environment variable](https://github.com/euctrl-pru/dotfiles/wiki/PATH-setup#findeditenv)
