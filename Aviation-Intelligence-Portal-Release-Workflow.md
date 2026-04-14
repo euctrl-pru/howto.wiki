@@ -66,7 +66,10 @@ Note: All files which should be edited are referenced in the GitHub repo using a
  * Click on _Email Studio_ &rarr; _Email_ &rarr; _Content_ &rarr; _AIU Newsletter_ (_my emails_ -> _EGSD_ -> _Newsletters_ -> _AIU Newsletter_).
  * Duplicate the previous month's AIU Newsletter.
  * You can create a folder in the _AIU Portal_ &rarr; _Whats New_ section on this [SharePoint page](https://eurocontrol.sharepoint.com/sites/ECTL-AviationIntelligenceUnit) to save the email images for the Portal release.
- * For updating the email you can refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46). For updating the first chart on the right side (_Evolution of daily flights in the EUROCONTROL area_) you can use this [link](https://ansperformance.eu/traffic_viz/).
+ * For updating the email you can refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46). For updating the first chart on the right side (_Evolution of daily flights in the EUROCONTROL area_) you can use this [link](https://ansperformance.eu/traffic_viz/).<sup>1</sup>
+
+<sup>1</sup>**Make sure to edit each block in the HTML Editor** to ensure that all block links and titles are up to date.
+<img height="400"  src="https://github.com/user-attachments/assets/a121682d-2650-45e3-8450-fdc746dc6f46" />
 
 ## Step 6: Send out a pre-release Newsletter for approval to HoU
 * **What:** Send out a pre-release email to the Head of Unit and team leaders in the AIU.
@@ -88,7 +91,11 @@ Note: All files which should be edited are referenced in the GitHub repo using a
 
 ## Step 7: Incorporate feedback into Newsletter 
 
-For changing the content of the email you can refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46).
+For changing the content of the email you can refer to this [video](https://eurocontrol.sharepoint.com/:v:/r/sites/ECTL-AviationIntelligenceUnit/Shared%20Documents/AIU%20Portal/How%20To/Salesforce%20Cloud%20_%20Sending%20out%20portal%20newsletter-20240916_161457-Meeting%20Recording.mp4?csf=1&web=1&e=ajOP46).<sup>1</sup>
+
+<sup>1</sup>**Make sure to edit each block in the HTML Editor** to ensure that all block links and titles are up to date.
+<img height="400"  src="https://github.com/user-attachments/assets/a121682d-2650-45e3-8450-fdc746dc6f46" />
+
 
 ## Step 8: Perform monthly data updates
 ### Task A: Excel files
