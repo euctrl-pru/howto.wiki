@@ -132,12 +132,18 @@ $ which Rscript
 Note: The `Rscript` file is usually stored in `C:\\Program Files\\R\\R-4.3.0\\bin`, unless you have moved it.
  * You get "Error in .oci.Connect(" error message. Make sure you have connections to PRU_TEST, PRU_AIRPORT and PRU_DEV set up in your environment variables
     
-    
+## Step 9: Regenerate Rmd files
+In the R console of the aiu-portal project, run the following code to regenerate the Rmd files and their corresponding HTML files
+```shell
+options(blogdown.hugo.dir = 'C:\\Users\\<user>\\dev\\R\\win-library\\4.0')
+blogdown::build_site(build_rmd=TRUE)
+```
+Push the updated files to the branch
 
 
 
 
-## Step 9: Publish portal by merging to main
+## Step 10: Publish portal by merging to main
 ```shell
 $ git checkout master
 
@@ -156,7 +162,7 @@ $ git push origin --follow-tags master
 
 Choose the tag according to the month number and start from 0 (ex.: v.9.8.0 for August), except if the tag was used already.
 
-## Step 10: Send out Newsletter
+## Step 11: Send out Newsletter
 When you are ready to send the Newsletter in Salesforce<sup>1</sup>, 
   1. Click on the "send" button.
 
@@ -179,8 +185,8 @@ For sending the email you can also refer to this [video](https://eurocontrol.sha
 
 &nbsp;&nbsp;<img  height="250" alt="image" src="https://github.com/user-attachments/assets/248fb017-66fd-41ba-acde-d662841c3561" />
 
-## Step 11: Publish CO2 data
+## Step 12: Publish CO2 data
 [tbd]
 
-## Step 12: Repeat step 1
+## Step 13: Repeat step 1
 [tbd]
