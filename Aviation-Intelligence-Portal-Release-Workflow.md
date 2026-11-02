@@ -193,7 +193,7 @@ How to update the CO2 CSV files:
  - Go to aiu-portal/content/efficiency/emissions.Rmd and knit the file.
  - Check whether the latest CSV file in \\ihx-vdm05\LIVE_var_www_performance$\data\download\csv has been updated with the latest month of data.
  - If the latest data is available, push the emissions.Rmd and emission.html to the main branch.
- - Ask Holger to update the xlsx file if it has not yet been updated.
+ - Ask Holger to update the xlsx file if it has not yet been updated (or add the data to the xlsx file manually and update the pivot tables).
 
 ## Step 13: Repeat step 1
 [tbd]
