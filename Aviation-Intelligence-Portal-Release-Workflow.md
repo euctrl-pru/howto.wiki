@@ -186,7 +186,14 @@ For sending the email you can also refer to this [video](https://eurocontrol.sha
 &nbsp;&nbsp;<img  height="250" alt="image" src="https://github.com/user-attachments/assets/248fb017-66fd-41ba-acde-d662841c3561" />
 
 ## Step 12: Publish CO2 data
-[tbd]
+After the billing date, the CO2 data should be published.
+
+How to update the CO2 CSV files:
+ - Open the aiu-portal repo.
+ - Go to aiu-portal/content/efficiency/emissions.Rmd and knit the file.
+ - Check whether the latest CSV file in \\ihx-vdm05\LIVE_var_www_performance$\data\download\csv has been updated with the latest month of data.
+ - If the latest data is available, push the emissions.Rmd and emission.html to the main branch.
+ - Ask Holger to update the xlsx file if it has not yet been updated.
 
 ## Step 13: Repeat step 1
 [tbd]
